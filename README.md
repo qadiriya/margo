@@ -1,3 +1,3 @@
-Margo 粋 Lips painted dark red Impenetrable eyeliner Makeup conceals the pain
+Margo 粋 personal website
 
 https://margo.k.vu/
